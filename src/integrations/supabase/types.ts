@@ -21,6 +21,7 @@ export type Database = {
           id: string
           question: string
         }
+        ComputedFields: never
         Insert: {
           answer_summary?: string | null
           created_at?: string
