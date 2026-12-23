@@ -2,28 +2,13 @@ import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-import { CV_LINK, HERO_AVAILABILITY, HERO_PROOF } from '@/lib/site-content';
+import { CV_LINK } from '@/lib/site-content';
 
 const read = (relative: string) =>
   readFileSync(fileURLToPath(new URL(relative, import.meta.url)), 'utf8');
 
-describe('hero proof card and buttons', () => {
-  it('lists the three requested proof points in order', () => {
-    expect(HERO_PROOF).toEqual([
-      { value: '10+ years', label: 'lasers, imaging and measurement data' },
-      { value: '6 projects', label: 'personal projects, code on GitHub' },
-      { value: '20 papers', label: 'h-index 13 on Google Scholar' },
-    ]);
-  });
-
-  it('states the availability line under the three points', () => {
-    expect(HERO_AVAILABILITY).toBe(
-      'Based in Ghent · open to roles in Belgium, the Netherlands, the rest of Europe and India',
-    );
-    expect(read('../routes/index.tsx')).toContain('{HERO_AVAILABILITY}');
-  });
-
-  it('puts the hero buttons in the requested order', () => {
+describe('homepage hero', () => {
+  it('puts the hero actions in the requested order', () => {
     const hero = read('../routes/index.tsx');
     const at = (needle: string) => {
       const index = hero.indexOf(needle);
@@ -31,7 +16,7 @@ describe('hero proof card and buttons', () => {
       return index;
     };
     const cv = at('{...CV_LINK}');
-    const email = at('<ProtectedEmail');
+    const email = at('<ProtectedEmail variant="outline"');
     const linkedin = at('>LinkedIn <');
     const github = at('>GitHub <');
     expect(cv).toBeLessThan(email);
@@ -48,16 +33,21 @@ describe('hero proof card and buttons', () => {
     });
   });
 
-  it('drops the retired hero buttons and keeps the email address hidden', () => {
+  it('drops the retired hero content and keeps the email address hidden', () => {
     const hero = read('../routes/index.tsx');
-    expect(hero).not.toContain('View selected work');
-    expect(hero).not.toContain('Contact on LinkedIn');
+    expect(hero).not.toContain('HERO_PROOF');
+    expect(hero).not.toContain('HERO_AVAILABILITY');
+    expect(hero).not.toContain('MapPin');
     expect(hero).not.toContain('mailto:');
   });
 
-  it('lays the hero out in two desktop columns sized to their content', () => {
+  it('uses the requested two-column layout and a reserved client-only scan', () => {
     const hero = read('../routes/index.tsx');
-    expect(hero).toContain('lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]');
-    expect(hero).not.toMatch(/(min-)?h-(screen|svh|dvh|lvh)/);
+    expect(hero).toContain('lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]');
+    expect(hero).toContain('lg:gap-14');
+    expect(hero).toContain("lazy(() => import('@/components/OctScan'))");
+    expect(hero).toContain('<ClientOnly');
+    expect(hero).toContain('<Suspense');
+    expect(hero).toContain('min-h-[700px]');
   });
 });

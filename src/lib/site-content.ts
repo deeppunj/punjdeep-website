@@ -1,16 +1,21 @@
-export const SOCIAL = { github: 'https://github.com/deeppunj', linkedin: 'https://www.linkedin.com/in/deeppunj/', tableau: 'https://public.tableau.com/app/profile/deep.punj' };
+export const SOCIAL = { github: 'https://github.com/deeppunj', linkedin: 'https://www.linkedin.com/in/deeppunj/', tableau: 'https://public.tableau.com/app/profile/deep.punj', scholar: 'https://scholar.google.com/citations?user=aYAGHRoAAAAJ&hl=en' };
 export const SHARE_IMAGE = 'https://punjdeep.com/og-image.png';
 export const WRITING = {
-  text: 'A LinkedIn series where I explain one data idea through optics, with the Python code on GitHub. The data in the posts is simulated, so the true answer is known.',
+  text: 'A LinkedIn series that explains one data idea at a time through optics and measurement. The data is simulated, so the true answer is known and you can see how close each method gets.',
   code: 'https://github.com/deeppunj/light-and-data',
   titles: ['Averaging noisy scans: standard error', 'Fourier transform: how OCT sees depth', 'When averaging fails: speckle'],
+  codeRows: [
+    { title: 'Nyquist: why slow sampling invents a signal', href: 'https://github.com/deeppunj/light-and-data/tree/main/04-nyquist' },
+    { title: 'Error bars: SD, SE and the 95% interval', href: 'https://github.com/deeppunj/light-and-data/tree/main/05-error-bars' },
+    { title: 'Least squares: what one bad reading does to a fit', href: 'https://github.com/deeppunj/light-and-data/tree/main/06-least-squares' },
+  ],
 };
 export const PERSON_JSON_LD = {
   '@context': 'https://schema.org', '@type': 'Person', name: 'Deep Punj', honorificSuffix: 'PhD',
-  jobTitle: 'Optical Engineer and Data Analyst', url: 'https://punjdeep.com',
+  jobTitle: 'Optical Engineer and Data Scientist', url: 'https://punjdeep.com',
   address: { '@type': 'PostalAddress', addressLocality: 'Ghent', addressCountry: 'BE' },
   alumniOf: [{ '@type': 'CollegeOrUniversity', name: 'Aix-Marseille Université' }, { '@type': 'CollegeOrUniversity', name: 'Cochin University of Science and Technology' }],
-  sameAs: ['https://www.linkedin.com/in/deeppunj/', 'https://github.com/deeppunj', 'https://public.tableau.com/app/profile/deep.punj'],
+  sameAs: ['https://www.linkedin.com/in/deeppunj/', 'https://github.com/deeppunj', 'https://public.tableau.com/app/profile/deep.punj', 'https://scholar.google.com/citations?user=aYAGHRoAAAAJ&hl=en'],
 };
 export const CV_LINK = {
   href: '/deep-punj-cv.pdf',
@@ -26,8 +31,8 @@ export const HERO_PROOF = [
 export const HERO_AVAILABILITY =
   'Based in Ghent · open to roles in Belgium, the Netherlands, the rest of Europe and India';
 export const ABOUT = [
-  'I am a physicist with a PhD in optics. At Ghent University I build and run laser and imaging systems, write Python programs for instrument control and image analysis, and check measurement data before anyone relies on it.',
-  'Over the past year I built GitHub projects that follow data from raw records to a tested result: SQL and Power BI reporting, machine learning on images and health records, and price forecasting. I am looking for data analyst and data scientist roles, and for optical engineering roles where the data matters.',
+  "I'm a physicist who builds optical instruments. At Ghent University I designed and built an in vivo retinal imaging system, and I run the lab's laser setups. Before that I worked on single-molecule optics in Marseille, Saudi Arabia, California, Chennai and Leiden.",
+  "Experiments taught me to distrust a number until I know how it was measured. I now bring that habit to data work, and I'm looking for a role as a data scientist, data analyst or optical engineer.",
 ];
 export const ABOUT_SERIES = {
   intro: 'I also write Light meets Data, a short LinkedIn series that explains data ideas through optics:',
@@ -41,8 +46,8 @@ export const EXPERIENCE: { dates: string; role: string; org: string; text?: stri
   {
     dates: 'Apr 2022 – present',
     role: 'Optical Engineer / Researcher',
-    org: 'Ghent University, Faculty of Pharmaceutical Sciences',
-    text: 'Designed and built an in vivo retinal system that combines an OCT imaging system with nanosecond lasers, now in the UZ Gent Animalarium core facility. I write the Python programs for instrument control, image analysis and scheduled laser checks, co-managed the move of the whole lab, handled equipment purchases, and train PhD students and postdocs.',
+    org: 'Ghent University',
+    text: 'Independently designed and built an in vivo retinal system that combines a Thorlabs OCT system with two nanosecond lasers, installed in the UZ Gent Animalarium core facility. I write the Python programs for instrument control, image analysis and routine laser checks, co-managed the move of the whole lab, and train PhD students and postdocs.',
   },
   {
     dates: 'Nov 2021',
@@ -51,53 +56,49 @@ export const EXPERIENCE: { dates: string; role: string; org: string; text?: stri
     text: 'Wrote Python scrapers to collect NGO funding data from several websites, then cleaned and merged it with pandas.',
   },
   {
-    dates: 'Jun 2019 – Apr 2022',
+    dates: 'Jun 2019 – Mar 2022',
     role: 'Postdoctoral Researcher, Single-Molecule Optics',
-    org: "Leiden University (Orrit's group)",
-    text: "Gold nanorod dimers: synthesis, SEM measurement and analysis, COMSOL simulations, and one- and two-photon fluorescence measurements of single molecules. Mentored a PhD student.",
+    org: 'Leiden University',
+    text: 'Measured and analysed the fluorescence of single molecules near gold nanorod dimers, with one- and two-photon excitation, and ran COMSOL simulations. Mentored a PhD student day to day.',
   },
   {
     dates: '2015 – 2019',
     role: 'Postdoctoral Researcher',
-    org: 'IIT Madras · UC Irvine · KAUST',
-    text: 'Plasmonics-assisted ptychography for high-resolution imaging, nanofabrication with FIB and SEM, and Lumerical FDTD modelling.',
+    org: 'IIT Madras, UC Irvine, KAUST',
+    text: 'High-resolution imaging with plasmonics-assisted ptychography, nanofabrication with a focused ion beam and electron microscope, and Lumerical FDTD modelling.',
   },
   {
     dates: '2012 – 2015',
     role: 'PhD, Nano-Optics',
     org: 'Institut Fresnel (CNRS), Aix-Marseille Université',
-    text: 'Modelled gold nanoantennas with FDTD and measured them with fluorescence correlation spectroscopy.',
+    text: 'Modelled gold nanoantennas and measured them with fluorescence correlation spectroscopy. First-author paper in Nature Nanotechnology.',
   },
   {
     dates: '2006 – 2011',
     role: 'Integrated M.Sc., Photonics',
-    org: 'Cochin University of Science and Technology, India',
+    org: 'Cochin University of Science and Technology',
   },
 ];
 export const PUBLICATIONS: {
   intro: string;
-  items: { journal: string; role: string; href?: string }[];
+  items: { title: string; journal: string; year: string; role: string; href?: string }[];
 } = {
-  intro: '20 journal papers, 4 as first author; h-index 13, about 1,100 citations (Google Scholar). Selected, newest first.',
+  intro: '21 journal papers, 4 as first author. h-index 13, about 1,100 citations.',
   items: [
-    { journal: 'Advanced Science (2026)', role: 'co-author' },
-    { journal: 'Science Advances 12(39) (2026)', role: 'co-author' },
-    { journal: 'Advanced Science 13(16) (2026)', role: 'co-author', href: 'https://doi.org/10.1002/advs.202516534' },
-    { journal: 'Investigative Ophthalmology & Visual Science 67(2) (2026)', role: 'co-author' },
-    { journal: 'Journal of Nanobiotechnology 23 (2025)', role: 'co-author', href: 'https://doi.org/10.1186/s12951-025-03640-3' },
-    { journal: 'Journal of Controlled Release 365 (2024)', role: 'co-author' },
-    { journal: 'International Journal of Molecular Sciences 24(4) (2023)', role: 'second author', href: 'https://doi.org/10.3390/ijms24043147' },
-    { journal: 'Journal of Controlled Release 354 (2023)', role: 'co-author' },
-    { journal: 'ACS Photonics 2 (2015)', role: 'first author' },
-    { journal: 'Nature Nanotechnology 8 (2013)', role: 'first author', href: 'https://doi.org/10.1038/nnano.2013.98' },
+    { title: "A plasmonic 'antenna-in-box' platform for enhanced single-molecule analysis at micromolar concentrations", journal: 'Nature Nanotechnology', year: '2013', role: 'first author', href: 'https://doi.org/10.1038/nnano.2013.98' },
+    { title: 'Self-assembled nanoparticle dimer antennas for plasmonic-enhanced single-molecule fluorescence detection at micromolar concentrations', journal: 'ACS Photonics', year: '2015', role: 'first author' },
+    { title: 'Nanosecond time scale transient optoplasmonic detection of single proteins', journal: 'Science Advances', year: '2022', role: 'co-author' },
+    { title: 'Two-photon-excited single-molecule fluorescence enhanced by gold nanorod dimers', journal: 'Nano Letters', year: '2022', role: 'co-author' },
+    { title: 'Photodisruption of the inner limiting membrane promotes retinal engraftment of stem-cell derived retinal ganglion cells', journal: 'Investigative Ophthalmology & Visual Science', year: '2026', role: 'co-author' },
+    { title: 'Photothermal transport for guiding nanoparticles through the vitreous humor', journal: 'Advanced Science', year: '2026', role: 'co-author', href: 'https://doi.org/10.1002/advs.202516534' },
   ],
 };
-export const CERTIFICATES: { label: string; href?: string }[] = [
+export const CERTIFICATES: { label: string; href?: string; role?: string }[] = [
   { label: 'Google Data Analytics Professional Certificate (SQL, R, Tableau, data cleaning)' },
   { label: 'IBM: Python for Data Science, AI and Development (Coursera, 2021)' },
   { label: 'First Order Optical System Design, University of Colorado Boulder (Coursera, 2021)' },
-  { label: 'Deloitte Australia Data Analytics Job Simulation (Forage, Oct 2026)' },
-  { label: 'Databricks course on Coursera (in progress)' },
+  { label: 'Deloitte Australia Data Analytics Job Simulation (Forage, Oct 2026)', role: 'job simulation' },
+  { label: 'Databricks Data Engineer Associate: Practical Guide (Packt, Coursera, 2026), a course certificate' },
   { label: 'Tableau Public: 6 visualisations', href: 'https://public.tableau.com/app/profile/deep.punj' },
 ];
 export const TEACHING: string[] = [
@@ -106,8 +107,9 @@ export const TEACHING: string[] = [
 ];
 export type ExpertiseProject = string | { slug: string; label: string };
 export const EXPERTISE: { title: string; description: string; projects: ExpertiseProject[] }[] = [
-  { title: 'Data analysis & reporting', description: 'SQL and PostgreSQL, Power BI with DAX measures, KPI definitions and data-quality checks.', projects: ['pilot-line-production-reporting', 'fda-drug-shortages-analytics'] },
-  { title: 'Machine learning & forecasting', description: 'scikit-learn models, validation split by group or by time, baselines, and results with their limits stated.', projects: ['laser-weld-defect-inspection', 'healthcare-risk-prioritisation', { slug: 'belgian-electricity-prices', label: 'Battery Dispatch' }] },
+  { title: 'Computer vision', description: 'Object detection and image classification, with tests that show where a model fails.', projects: ['aerial-vehicle-detection', 'laser-weld-defect-inspection'] },
+  { title: 'Data analysis & reporting', description: 'SQL and PostgreSQL, Power BI with DAX measures, KPI definitions and data-quality checks.', projects: ['pilot-line-production-reporting', 'fda-drug-shortages-analytics', 'cookie-cats-ab-test'] },
+  { title: 'Machine learning & forecasting', description: 'scikit-learn models, validation split by group or by time, baselines, and results with their limits stated.', projects: ['laser-weld-defect-inspection', 'healthcare-risk-prioritisation', { slug: 'belgian-electricity-prices', label: 'Battery Dispatch' }, 'storm-loss-model'] },
   { title: 'Python & data pipelines', description: 'pandas, ETL from raw files to database tables, automated tests and MLflow tracking.', projects: ['healthcare-risk-prioritisation', 'laser-weld-defect-inspection'] },
   { title: 'Optical engineering & imaging', description: 'Lasers, OCT, microscopy, instrument control in Python and photonics simulation.', projects: ['photonic-coupling-assembly-tolerance', 'laser-weld-defect-inspection'] },
 ];

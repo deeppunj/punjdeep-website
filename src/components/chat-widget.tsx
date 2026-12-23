@@ -62,14 +62,14 @@ export function ChatWidget() {
             />
             <div className="min-w-0 flex-1">
               <p className="truncate text-sm font-semibold">Ask about Deep</p>
-              <p className="truncate font-mono text-xs text-muted-foreground">
+              <p className="truncate font-mono text-sm text-muted-foreground">
                 Answers from the portfolio content
               </p>
             </div>
             {messages.length > 0 && (
               <button
                 type="button"
-                className="rounded-md px-2 py-1 font-mono text-xs uppercase text-muted-foreground transition-colors hover:text-foreground"
+                className="rounded-md px-2 py-1 text-sm text-muted-foreground transition-colors hover:text-foreground"
                 onClick={() => setMessages([])}
               >
                 Clear
@@ -99,7 +99,7 @@ export function ChatWidget() {
                       <button
                         key={suggestion}
                         type="button"
-                        className="rounded-full border border-border px-3 py-1.5 text-xs font-medium text-foreground/85 transition-colors hover:border-primary hover:text-primary"
+                        className="rounded-full border border-border px-3 py-1.5 text-sm font-medium text-foreground/85 transition-colors hover:border-primary hover:text-primary"
                         onClick={() => sendMessage({ text: suggestion })}
                       >
                         {suggestion}
@@ -165,7 +165,7 @@ export function ChatWidget() {
                 <PromptInputSubmit status={status} onStop={stop} disabled={busy && false} />
               </PromptInputFooter>
             </PromptInput>
-            <p className="mt-2 text-center font-mono text-[11px] text-muted-foreground">
+            <p className="mt-2 text-center font-mono text-sm text-muted-foreground">
               AI answers from the site content — details are best confirmed with Deep directly.
             </p>
           </div>

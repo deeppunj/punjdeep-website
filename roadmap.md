@@ -25,3 +25,7 @@
 - [x] Add home page Experience timeline (6 entries, accent line + dots, dates left on desktop / above on phones, Download CV underneath) and renumber section labels 01–05 — verified in preview
 - [x] Add Publications, Certificates and training and Teaching lists to the About page only (thin dividers, roles in mono, DOI/Tableau links in a new tab) — verified in preview
 - [x] Home Writing section (3 LinkedIn post cards + Code on GitHub), footer links, 1200x630 share image on every page, Person JSON-LD on home, own titles for the two new case studies; checked all pages at 375/1440 in both themes and every external link/image
+- [x] Step 1: add the supplied OCT simulation, replace the homepage introduction and simplify small labels; type-checked and verified in preview
+- [x] Step 2: apply the attached nine-project homepage content brief word for word, with filters and the expanded Experience and Writing sections; do not publish
+- [x] Step 3: apply the attached case-study, About, Expertise, contact and metadata brief exactly, including the interactive coupler figure; do not publish
+- [x] Keep both supplied interactive components fully type-checked with type-only annotations and non-null assertions

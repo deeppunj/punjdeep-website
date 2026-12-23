@@ -8,14 +8,15 @@ describe('share image and person data', () => {
     expect(meta.find(m => m.property === 'og:image')?.content).toBe('https://punjdeep.com/og-image.png');
     expect(meta.find(m => m.name === 'twitter:image')?.content).toBe(SHARE_IMAGE);
   });
-  it('Person JSON-LD has no email or telephone and lists the three profiles', () => {
+  it('Person JSON-LD has no email or telephone and lists the four profiles', () => {
     const json = JSON.stringify(PERSON_JSON_LD);
     expect(json).not.toMatch(/email|telephone|@outlook/i);
-    expect(PERSON_JSON_LD.sameAs).toEqual([SOCIAL.linkedin, SOCIAL.github, SOCIAL.tableau]);
+    expect(PERSON_JSON_LD.sameAs).toEqual([SOCIAL.linkedin, SOCIAL.github, SOCIAL.tableau, SOCIAL.scholar]);
+    expect(PERSON_JSON_LD.jobTitle).toBe('Optical Engineer and Data Scientist');
     expect(PERSON_JSON_LD.address.addressLocality).toBe('Ghent');
   });
-  it('the two new case studies have their own title and description', () => {
-    for (const slug of ['pilot-line-production-reporting', 'belgian-electricity-prices']) {
+  it('the five newer case studies have their own title and description', () => {
+    for (const slug of ['pilot-line-production-reporting', 'belgian-electricity-prices', 'aerial-vehicle-detection', 'cookie-cats-ab-test', 'storm-loss-model']) {
       expect(getProject(slug)?.seoTitle).toBeTruthy();
       expect(getProject(slug)?.seoDescription).toBeTruthy();
     }
