@@ -32,7 +32,7 @@ describe('home page experience section', () => {
   it('removes the old numbered labels and keeps the new section headings', () => {
     const content = [read('../routes/index.tsx'), read('../components/portfolio-sections.tsx')].join('\n');
     expect(content).not.toMatch(/0[1-6] \/ (Selected work|Experience|Writing|Connected capabilities|About|Get in touch)/);
-    for (const heading of ['Nine projects, all with public code', 'Experience', 'Light meets Data', 'What I work with, and where to see it', 'Hiring for a role like this?']) expect(content).toContain(heading);
+    for (const heading of ['Ten projects, all with public code', 'Experience', 'Light meets Data', 'What I work with, and where to see it', 'Hiring for a role like this?']) expect(content).toContain(heading);
   });
 
   it('uses a timeline of dots on an accent line', () => {

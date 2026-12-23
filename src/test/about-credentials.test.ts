@@ -40,8 +40,9 @@ describe('about page credentials', () => {
       'Databricks Data Engineer Associate: Practical Guide (Packt, Coursera, 2026), a course certificate',
       'Tableau Public: 6 visualisations',
     ]);
-    expect(CERTIFICATES[3]?.role).toBe('job simulation');
-    expect(CERTIFICATES.find(c => c.href)?.href).toBe('https://public.tableau.com/app/profile/deep.punj');
+    expect(CERTIFICATES[3]?.role).toBeUndefined();
+    expect(CERTIFICATES.find(c => c.label.startsWith('Tableau Public'))?.href).toBe('https://public.tableau.com/app/profile/deep.punj');
+    expect(CERTIFICATES.find(c => c.label.startsWith('Databricks'))).toMatchObject({ href: 'https://github.com/deeppunj/databricks-capstone-project', linkLabel: 'taxi trip capstone on GitHub' });
     expect(TEACHING).toHaveLength(2);
   });
 
@@ -62,7 +63,7 @@ describe('about page credentials', () => {
     for (const name of ['Publications', 'Certificates and training', 'Teaching']) expect(credentials).toContain(`>${name}</h2>`);
     expect(credentials.match(/border-t border-border/g)?.length).toBe(3);
     expect(credentials).toContain('border-b border-border py-3');
-    expect(credentials.match(/target="_blank" rel="noopener noreferrer"/g)?.length).toBe(3);
+    expect(credentials.match(/target="_blank" rel="noopener noreferrer"/g)?.length).toBe(4);
     expect(credentials).toContain('font-mono text-sm text-muted-foreground');
     expect(credentials).not.toContain('text-xs');
     expect(credentials).not.toContain('text-[13px]');

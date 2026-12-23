@@ -93,12 +93,12 @@ export const PUBLICATIONS: {
     { title: 'Photothermal transport for guiding nanoparticles through the vitreous humor', journal: 'Advanced Science', year: '2026', role: 'co-author', href: 'https://doi.org/10.1002/advs.202516534' },
   ],
 };
-export const CERTIFICATES: { label: string; href?: string; role?: string }[] = [
+export const CERTIFICATES: { label: string; href?: string; linkLabel?: string; role?: string }[] = [
   { label: 'Google Data Analytics Professional Certificate (SQL, R, Tableau, data cleaning)' },
   { label: 'IBM: Python for Data Science, AI and Development (Coursera, 2021)' },
   { label: 'First Order Optical System Design, University of Colorado Boulder (Coursera, 2021)' },
   { label: 'Deloitte Australia Data Analytics Job Simulation (Forage, Oct 2026)' },
-  { label: 'Databricks Data Engineer Associate: Practical Guide (Packt, Coursera, 2026), a course certificate' },
+  { label: 'Databricks Data Engineer Associate: Practical Guide (Packt, Coursera, 2026), a course certificate', href: 'https://github.com/deeppunj/databricks-capstone-project', linkLabel: 'taxi trip capstone on GitHub' },
   { label: 'Tableau Public: 6 visualisations', href: 'https://public.tableau.com/app/profile/deep.punj' },
 ];
 export const TEACHING: string[] = [
@@ -111,7 +111,7 @@ export const EXPERTISE: { title: string; description: string; projects: Expertis
   { title: 'Data analysis & reporting', description: 'SQL and PostgreSQL, Power BI with DAX measures, KPI definitions and data-quality checks.', projects: ['pilot-line-production-reporting', 'fda-drug-shortages-analytics', 'cookie-cats-ab-test'] },
   { title: 'Machine learning & forecasting', description: 'scikit-learn models, validation split by group or by time, baselines, and results with their limits stated.', projects: ['laser-weld-defect-inspection', 'healthcare-risk-prioritisation', { slug: 'belgian-electricity-prices', label: 'Battery Dispatch' }, 'storm-loss-model'] },
   { title: 'Python & data pipelines', description: 'pandas, ETL from raw files to database tables, automated tests and MLflow tracking.', projects: ['healthcare-risk-prioritisation', 'laser-weld-defect-inspection'] },
-  { title: 'Optical engineering & imaging', description: 'Lasers, OCT, microscopy, instrument control in Python and photonics simulation.', projects: ['photonic-coupling-assembly-tolerance', 'laser-weld-defect-inspection'] },
+  { title: 'Optical engineering & imaging', description: 'Lasers, OCT, microscopy, instrument control in Python and photonics simulation.', projects: ['photonic-coupling-assembly-tolerance', 'optical-design-lab', 'laser-weld-defect-inspection'] },
 ];
 export function pageHead(title: string, description: string, path: string, _image?: string) {
   return { meta: [

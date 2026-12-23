@@ -86,7 +86,7 @@ export function AboutCredentials() {
       <h2 id="certificates-title" className="editorial-title text-3xl sm:text-4xl">Certificates and training</h2>
       <ul className="mt-6 max-w-2xl border-t border-border">
         {CERTIFICATES.map(c => <li key={c.label} className={credentialRow}>
-          <span className="min-w-0">{c.href ? <a href={c.href} target="_blank" rel="noopener noreferrer" className={credentialLink}>{c.label}</a> : c.label}</span>
+          <span className="min-w-0">{c.linkLabel ? <>{c.label} <a href={c.href} target="_blank" rel="noopener noreferrer" className={credentialLink}>{c.linkLabel}</a></> : c.href ? <a href={c.href} target="_blank" rel="noopener noreferrer" className={credentialLink}>{c.label}</a> : c.label}</span>
           {c.role && <span className="shrink-0 font-mono text-sm text-muted-foreground">{c.role}</span>}
         </li>)}
       </ul>

@@ -16,7 +16,7 @@ function OctScanFallback() {
 
 export const Route = createFileRoute('/')({
   staticData: { sitemap: true },
-  head: () => pageHead('Deep Punj, PhD | Optical Engineer and Data Scientist', 'Physicist and optical engineer in Ghent. Nine public projects in computer vision, machine learning, SQL and reporting, each with its limits stated.', '/'),
+  head: () => pageHead('Deep Punj, PhD | Optical Engineer and Data Scientist', 'Physicist and optical engineer in Ghent. Ten public projects in computer vision, machine learning, SQL and reporting, each with its limits stated.', '/'),
   component: Index,
 });
 function Index() {
@@ -40,7 +40,7 @@ function Index() {
       </div>
     </section>
     <section id="projects" className="page-width scroll-mt-28 section-space pt-12 md:pt-16" aria-labelledby="projects-title">
-      <div className="grid grid-cols-[minmax(0,1fr)_auto] items-end gap-5 sm:flex sm:justify-between"><div className="min-w-0"><h2 id="projects-title" className="editorial-title mt-4 text-4xl sm:text-5xl">Nine projects, all with public code</h2><p className="mt-5 max-w-[68ch] leading-relaxed text-muted-foreground">Each one is a personal project. The label says where the data comes from, and every case study ends with what the project cannot show.</p></div><span className="shrink-0 text-sm text-muted-foreground" aria-live="polite">{projects.length} projects</span></div>
+      <div className="grid grid-cols-[minmax(0,1fr)_auto] items-end gap-5 sm:flex sm:justify-between"><div className="min-w-0"><h2 id="projects-title" className="editorial-title mt-4 text-4xl sm:text-5xl">Ten projects, all with public code</h2><p className="mt-5 max-w-[68ch] leading-relaxed text-muted-foreground">Each one is a personal project. The label says where the data comes from, and every case study ends with what the project cannot show.</p></div><span className="shrink-0 text-sm text-muted-foreground" aria-live="polite">{projects.length} projects</span></div>
       <p className="mt-8 text-base text-muted-foreground">Show</p>
       <div className="mb-8 mt-2 flex flex-wrap gap-2" role="group" aria-label="Filter projects by primary discipline">{CATEGORIES.map(c => <Button key={c} variant={category === c ? 'default' : 'ghost'} aria-pressed={category === c} onClick={() => setCategory(c)} className="h-10">{c}</Button>)}</div>
       {category === 'All' ? <div>
