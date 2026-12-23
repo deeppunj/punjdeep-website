@@ -31,7 +31,7 @@ export const HERO_PROOF = [
 export const HERO_AVAILABILITY =
   'Based in Ghent · open to roles in Belgium, the Netherlands, the rest of Europe and India';
 export const ABOUT = [
-  "I'm a physicist who builds optical instruments. At Ghent University I designed and built an in vivo retinal imaging system, and I run the lab's laser setups. Before that I worked on single-molecule optics in Marseille, Saudi Arabia, California, Chennai and Leiden.",
+  "I'm a physicist who builds optical instruments. At Ghent University I designed and built an in vivo retinal imaging system, and I run the lab's laser setups. Before that I worked in nano-optics labs in Marseille, Saudi Arabia, California, Chennai and Leiden.",
   "Experiments taught me to distrust a number until I know how it was measured. I now bring that habit to data work, and I'm looking for a role as a data scientist, data analyst or optical engineer.",
 ];
 export const ABOUT_SERIES = {
@@ -97,7 +97,7 @@ export const CERTIFICATES: { label: string; href?: string; role?: string }[] = [
   { label: 'Google Data Analytics Professional Certificate (SQL, R, Tableau, data cleaning)' },
   { label: 'IBM: Python for Data Science, AI and Development (Coursera, 2021)' },
   { label: 'First Order Optical System Design, University of Colorado Boulder (Coursera, 2021)' },
-  { label: 'Deloitte Australia Data Analytics Job Simulation (Forage, Oct 2026)', role: 'job simulation' },
+  { label: 'Deloitte Australia Data Analytics Job Simulation (Forage, Oct 2026)' },
   { label: 'Databricks Data Engineer Associate: Practical Guide (Packt, Coursera, 2026), a course certificate' },
   { label: 'Tableau Public: 6 visualisations', href: 'https://public.tableau.com/app/profile/deep.punj' },
 ];

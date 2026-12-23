@@ -29,3 +29,4 @@
 - [x] Step 2: apply the attached nine-project homepage content brief word for word, with filters and the expanded Experience and Writing sections; do not publish
 - [x] Step 3: apply the attached case-study, About, Expertise, contact and metadata brief exactly, including the interactive coupler figure; do not publish
 - [x] Keep both supplied interactive components fully type-checked with type-only annotations and non-null assertions
+- [x] Apply the requested homepage, project-row, case-study and About polish; build check only, no publish

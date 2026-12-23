@@ -279,7 +279,7 @@ const HOME_CARD_DETAILS: Record<string, Partial<Project> & { provenance: string;
   },
   'storm-loss-model': {
     provenance: 'Public NOAA data', categories: ['Machine learning', 'Analytics'],
-    description: 'A simulation of 100,000 years estimates how bad a rare tornado year can be. A language model running on a laptop reads 500 storm reports, and its answers are checked against the official records.',
+    description: 'A simulation of 100,000 years estimates how bad a rare tornado year can be. A small language model, run locally, reads 500 storm reports, and its answers are checked against the official records.',
     stack: ['Python', 'Monte Carlo', 'Llama 3.2'],
   },
   'healthcare-risk-prioritisation': {

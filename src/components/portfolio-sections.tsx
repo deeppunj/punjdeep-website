@@ -24,7 +24,7 @@ export function ExperienceSection() {
   </section>;
 }
 export function WritingSection() {
-  return <section id="writing" className="page-width scroll-mt-28 section-space" aria-labelledby="writing-title">
+  return <section id="writing" className="page-width scroll-mt-28 section-space pb-5 md:pb-8" aria-labelledby="writing-title">
     <h2 id="writing-title" className="editorial-title mt-4 text-4xl sm:text-5xl">Light meets Data</h2>
     <p className="mt-6 max-w-[68ch] leading-relaxed text-muted-foreground">{WRITING.text}</p>
     <ul className="mt-8 grid gap-4 md:grid-cols-3">
