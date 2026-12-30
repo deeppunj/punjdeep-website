@@ -3,12 +3,7 @@ export const SHARE_IMAGE = 'https://punjdeep.com/og-image.png';
 export const WRITING = {
   text: 'A LinkedIn series that explains one data idea at a time through optics and measurement. The data is simulated, so the true answer is known and you can see how close each method gets.',
   code: 'https://github.com/deeppunj/light-and-data',
-  titles: ['Averaging noisy scans: standard error', 'Fourier transform: how OCT sees depth', 'When averaging fails: speckle'],
-  codeRows: [
-    { title: 'Nyquist: why slow sampling invents a signal', href: 'https://github.com/deeppunj/light-and-data/tree/main/04-nyquist' },
-    { title: 'Error bars: SD, SE and the 95% interval', href: 'https://github.com/deeppunj/light-and-data/tree/main/05-error-bars' },
-    { title: 'Least squares: what one bad reading does to a fit', href: 'https://github.com/deeppunj/light-and-data/tree/main/06-least-squares' },
-  ],
+  titles: ['Averaging noisy scans: standard error', 'Fourier transform: how OCT sees depth', 'When averaging fails: speckle', 'Nyquist: why slow sampling invents a signal', 'Error bars: SD, SE and the 95% interval', 'Least squares: what one bad reading does to a fit'],
 };
 export const PERSON_JSON_LD = {
   '@context': 'https://schema.org', '@type': 'Person', name: 'Deep Punj', honorificSuffix: 'PhD',
@@ -23,15 +18,8 @@ export const CV_LINK = {
   target: '_blank',
   rel: 'noopener noreferrer',
 } as const;
-export const HERO_PROOF = [
-  { value: '10+ years', label: 'lasers, imaging and measurement data' },
-  { value: '6 projects', label: 'personal projects, code on GitHub' },
-  { value: '20 papers', label: 'h-index 13 on Google Scholar' },
-];
-export const HERO_AVAILABILITY =
-  'Based in Ghent · open to roles in Belgium, the Netherlands, the rest of Europe and India';
 export const ABOUT = [
-  "I'm a physicist who builds optical instruments. At Ghent University I designed and built an in vivo retinal imaging system, and I run the lab's laser setups. Before that I worked in nano-optics labs in Marseille, Saudi Arabia, California, Chennai and Leiden.",
+  "I'm a physicist who builds optical instruments. At Ghent University I independently designed and built an in vivo retinal photoporation system that combines an OCT system with two nanosecond lasers, and I run the lab's laser setups. Before that I worked in nano-optics labs in Marseille, Saudi Arabia, California, Chennai and Leiden.",
   "Experiments taught me to distrust a number until I know how it was measured. I now bring that habit to data work, and I'm looking for a role as a data scientist, data analyst or optical engineer.",
 ];
 export const ABOUT_SERIES = {
@@ -40,6 +28,9 @@ export const ABOUT_SERIES = {
     { label: 'Standard error', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7521910693827264514' },
     { label: 'Fourier transforms in OCT', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7523538152041402369' },
     { label: 'Speckle', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7525337359144484864' },
+    { label: 'Sampling too slowly', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7527432290172338176' },
+    { label: 'Error bars', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7532577377240154112' },
+    { label: 'Least squares', href: 'https://www.linkedin.com/feed/update/urn:li:activity:7536089694715936768' },
   ],
 };
 export const EXPERIENCE: { dates: string; role: string; org: string; text?: string }[] = [
@@ -47,7 +38,7 @@ export const EXPERIENCE: { dates: string; role: string; org: string; text?: stri
     dates: 'Apr 2022 – present',
     role: 'Optical Engineer / Researcher',
     org: 'Ghent University',
-    text: 'Independently designed and built an in vivo retinal system that combines a Thorlabs OCT system with two nanosecond lasers, installed in the UZ Gent Animalarium core facility. I write the Python programs for instrument control, image analysis and routine laser checks, co-managed the move of the whole lab, and train PhD students and postdocs.',
+    text: 'Independently designed and built an in vivo retinal photoporation system that combines a Thorlabs OCT system with two nanosecond lasers, installed in the UZ Gent Animalarium core facility. Write the Python programs that control cameras and stages, analyze images and run routine quality checks on the optical setups; one of them moves each selected cell onto the laser spot automatically. Co-managed the move of the whole lab, train PhD students and postdocs, and teach in the annual Specialist Microscopy course.',
   },
   {
     dates: 'Nov 2021',
@@ -59,19 +50,19 @@ export const EXPERIENCE: { dates: string; role: string; org: string; text?: stri
     dates: 'Jun 2019 – Mar 2022',
     role: 'Postdoctoral Researcher, Single-Molecule Optics',
     org: 'Leiden University',
-    text: 'Measured and analysed the fluorescence of single molecules near gold nanorod dimers, with one- and two-photon excitation, and ran COMSOL simulations. Mentored a PhD student day to day.',
+    text: 'Measured and analyzed the fluorescence of single molecules near gold nanorod dimers, with one- and two-photon excitation, and ran COMSOL simulations. Mentored a PhD student day to day.',
   },
   {
     dates: '2015 – 2019',
     role: 'Postdoctoral Researcher',
     org: 'IIT Madras, UC Irvine, KAUST',
-    text: 'High-resolution imaging with plasmonics-assisted ptychography, nanofabrication with a focused ion beam and electron microscope, and Lumerical FDTD modelling.',
+    text: 'Worked on plasmonics-assisted ptychography for high-resolution imaging, nanofabrication with a focused ion beam and electron microscope, and Lumerical FDTD modeling.',
   },
   {
     dates: '2012 – 2015',
     role: 'PhD, Nano-Optics',
     org: 'Institut Fresnel (CNRS), Aix-Marseille Université',
-    text: 'Modelled gold nanoantennas and measured them with fluorescence correlation spectroscopy. First-author paper in Nature Nanotechnology.',
+    text: 'Modeled gold nanoantennas with FDTD, measured them with fluorescence correlation spectroscopy and analyzed the curves. First-author paper in Nature Nanotechnology.',
   },
   {
     dates: '2006 – 2011',

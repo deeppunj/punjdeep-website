@@ -36,14 +36,7 @@ export function WritingSection() {
         </a>
       </li>)}
     </ul>
-    <ul className="mt-8 max-w-3xl border-b border-border">
-      {WRITING.codeRows.map(row => <li key={row.href} className="border-t border-border">
-        <a href={row.href} target="_blank" rel="noopener noreferrer" className="flex flex-col gap-2 py-4 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
-          <span className="min-w-0 font-medium">{row.title}</span>
-          <span className="inline-flex shrink-0 items-center gap-1 text-sm text-primary">Code on GitHub <ArrowUpRight aria-hidden className="size-4"/></span>
-        </a>
-      </li>)}
-    </ul>
+    <p className="mt-6"><a href={WRITING.code} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-primary underline decoration-border underline-offset-4 hover:decoration-primary">Python code for every post on GitHub <ArrowUpRight aria-hidden className="size-4"/></a></p>
   </section>;
 }
 export function ExpertiseSection({ standalone = false }: { standalone?: boolean }) {
